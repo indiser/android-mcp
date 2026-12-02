@@ -134,7 +134,7 @@ android-mcp/
 ### Install
 
 ```bash
-git clone https://github.com/your-username/android-mcp
+git clone https://github.com/indiser/android-mcp
 cd android-mcp
 uv sync          # or: pip install -r requirements.txt
 ```
